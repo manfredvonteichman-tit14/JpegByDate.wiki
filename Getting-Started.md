@@ -1,4 +1,4 @@
-# Befehlszeilenargumente
+## Befehlszeilenargumente
 JpegByDate wird standardmäßig über die Konsole ausgeführt. Dabei können folgende Argumente mit übergeben werden:
 
 __h, --help__
