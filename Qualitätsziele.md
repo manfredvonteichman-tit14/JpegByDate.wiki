@@ -9,13 +9,29 @@
     Aufwand zur Ausführung von Verbesserungen, zur Fehlerbeseitigung oder
     Anpassung an Umgebungsänderungen.
 
+#### Modularität
+
+Mit der **LOC per Modul** Metrik wird die Modularität des Produkts bestimmt.
+
+#### Dokumentation
+
+Die Dokumentationsrate wird mit der Metrik **Lack of Documentation** gezeigt.
+
 ### Stabilität
 
     Wahrscheinlichkeit des Auftretens unerwarteter Wirkungen von Änderungen.
 
+#### Tests / statement coverage
+
+_tbd: Tests auf externer Ebene_
+
 ### Prüfbarkeit / Testbarkeit
 
     Aufwand, der zur Prüfung der geänderten Software notwendig ist.
+
+#### Tests / statement coverage
+
+_tbd: Tests auf interner Ebene_
 
 ## Zuverlässigkeit
 
@@ -32,3 +48,33 @@
 
     Das Leistungsniveau wiederherzustellen und die direkt betroffenen Daten wiedergewinnen.
     Zu berücksichtigen sind die dafür benötigte Zeit und der benötigte Aufwand.
+
+***
+
+## Metriken
+
+### LOC - Lines of Code
+
+     LOC = Anzahl an Codezeilen ohne Kommentare und Leerzeilen
+     Referenzwert: -
+     Toleranzbereich: -
+
+### LOCpM - LOC per Module
+
+    LOCpM = (LOC / Anzahl der Module)
+    Referenzwert: -
+    Toleranzbereich: -
+
+### LOD - Lack of Documentation
+
+    LOD = 1.0 - (dokumentierte code elemente / alle code elemente)
+    Referenzwert: -
+    Toleranzbereich: -
+
+### TCSB- Test Coverage on Statement Base
+
+_tbd_
+
+### TFRMT - Test Failure Rate per Module Test
+
+_tbd_
