@@ -78,3 +78,17 @@ _tbd_
 ### TFRMT - Test Failure Rate per Module Test
 
 _tbd_
+
+
+## Metrik Generierung ##
+
+Zur Erfassung der Metriken bietet die IDE GPS eine Integration des GNAT Metric-Tools.
+
+Mittels der Zeile
+
+`gnat metric -dd -ox D:\Users\Andi\Documents\GitHub\JpegByDate\bin\/metrix.xml -x -PD:\Users\Andi\Documents\GitHub\JpegByDate\src\jpegbydate.gpr --declarations --statements --lines --lines-code --lines-comment --lines-blank --lines-average --lines-eol-comment`
+
+wird ein XML-File mit den entsprechenden Metriken generiert.
+
+
+
