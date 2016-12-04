@@ -15,39 +15,39 @@ Mit der **LOC per Modul** Metrik wird die Modularität des Produkts bestimmt.
 
 #### Dokumentation
 
-Die Dokumentationsrate wird mit der Metrik **Lack of Documentation** gezeigt.
+Der Dokumentationsgrad wird mit der Metrik **Comment Rate** gemessen.
 
 ### Stabilität
 
-    Wahrscheinlichkeit des Auftretens unerwarteter Wirkungen von Änderungen.
+Wahrscheinlichkeit des Auftretens unerwarteter Wirkungen von Änderungen.
 
-#### Tests / statement coverage
+#### Tests
 
-_tbd: Tests auf externer Ebene_
+Tests auf externer Ebene / des Programms auf CLI-Ebene
 
 ### Prüfbarkeit / Testbarkeit
 
-    Aufwand, der zur Prüfung der geänderten Software notwendig ist.
+Aufwand, der zur Prüfung der geänderten Software notwendig ist.
 
-#### Tests / statement coverage
+#### Tests
 
-_tbd: Tests auf interner Ebene_
+Modultests
 
 ## Zuverlässigkeit
 
 ### Reife
 
-    Geringe Versagenshäufigkeit durch Fehlerzustände.
+Geringe Versagenshäufigkeit durch Fehlerzustände.
+
+#### Tests
+
+Externe Tests
 
 ### Fehlertoleranz
 
-    Spezifiziertes Leistungsniveau bei Software-Fehlern oder Nicht-Einhaltung
-    ihrer spezifizierten Schnittstelle zu bewahren.
+#### Tests
 
-### Wiederherstellbarkeit
-
-    Das Leistungsniveau wiederherzustellen und die direkt betroffenen Daten wiedergewinnen.
-    Zu berücksichtigen sind die dafür benötigte Zeit und der benötigte Aufwand.
+Externe Tests zeigen die Reaktion des Systems auf Fehlerzustände
 
 ***
 
@@ -62,23 +62,26 @@ _tbd: Tests auf interner Ebene_
 ### LOCpM - LOC per Module
 
     LOCpM = (LOC / Anzahl der Module)
-    Referenzwert: -
-    Toleranzbereich: -
+    Referenzwert: 75
+    Toleranzbereich: 50 - 100
 
-### LOD - Lack of Documentation
+### Comment Rate
 
-    LOD = 1.0 - (dokumentierte code elemente / alle code elemente)
-    Referenzwert: -
-    Toleranzbereich: -
+    CR = Comments / LOC
+    Referenzwert: 10
+    Toleranzbereich: 5 - 10
 
 ### TCSB- Test Coverage on Statement Base
 
-_tbd_
+    Prozentsatz der von Tests abgedeckten Code-Elemente
+    Referenzwert: 100%
+    Toleranzbereich: 90 - 100%
 
 ### TFRMT - Test Failure Rate per Module Test
 
-_tbd_
-
+    Zahl der fehlgeschlagenen Tests
+    Referenzwert: 0
+    Toleranzbereich: 0 - 5
 
 ## Metrik Generierung ##
 
