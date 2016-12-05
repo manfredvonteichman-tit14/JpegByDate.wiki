@@ -1,34 +1,92 @@
-## Befehlszeilenargumente
-JpegByDate wird standardmäßig über die Konsole ausgeführt. Dabei können folgende Argumente mit übergeben werden:
+## Command line arguments
+JpegByDate runs through the console by default. The following arguments can be set:
 
-__h, --help__
+> __Example input:__ JpegByDate.exe -d ????-??-17 -r -f Pictures\*.\* -p c:\tmp -c
 
-    Hilfefunktion die einen Hilfetext ausgibt.
+__-c__
 
-__-d, --date__ *YYYY-MM-DD*
+    Display full path and name instead of just the simple name
 
-    Filtert die Ergebnisse nach der Datumseingabe, die im positiven Datumsformat der ISO 8061 angegeben werden muss.
-    Es können bei der Angabe auch sogenannte Wildcards in Form eines '?' verwendet werden.
+__-d__ *YYYY-MM-DD*
 
-__-r, --recursive__
+    Set the date to filter the pictures
+    Allowed are digits and ? as a wildcard
 
-    Aktiviert die rekursive Suche, bei der alle Unterverzeichnisse mit berücksichtigt werden.
+__-f__ *filepattern*
 
-__-f, --file__ *filename*
+    Specify a pattern to filter filenames
+    Use charcters or * (general wildcard) or ? (single character wildcard)
 
-    Eine Suche, die sich auf Dateien beschränkt, deren Namen dem angegebenen Suchmuster entsprechen.
-    Das Muster muss mit Wildcards (*,?) angegeben werden.
+__-h__
 
-__-p, --path__ *initial directory*
+    Display this help text
 
-    Wird JpegByDate nicht im Suchverzeichnis ausgeführt, muss hier das gewünschte Suchverzeichnis angegeben werden.
+__-p__ *path*
 
-__-c, --complete__
+    Specifiy a path to search for pictures (absolute or relative)
 
-    Erweitert die Konsolenausgabe dahin, dass der komplette Pfad der gefundenen Dateien ausgegeben wird.
+__-r__
 
-__-e, --export__
+    Enable recursive directory search
 
-    Stellt die Ausgabe im CSV Format bereit. 
+__-t__ *HH:MM:SS*
 
-> __Beispieleingabe:__ JpegByDate -d ????-??-17 -r -f Urlaub\*.\* -p c:\tmp -c
+    Set the time to filter the pictures
+    Allowed are digits and ? as a wildcard
+
+__--minSize=__*number*
+
+    Specify the minimum picture filesize
+
+__--maxSize=__*number*
+
+    Specify the maximum picture filesize
+
+__--minWidth=__*number*
+
+    Specify the minimum picture width
+
+__--maxWidth=__*number*
+
+    Specify the maximum picture width
+
+__--minHeight=__*number*
+
+    Specify the minimum picture height
+
+__--maxHeight=__*number*
+
+    Specify the maximum picture height
+
+__--startDate=__*YYYY-MM-DD*
+
+    Set the starting date to filter the pictures
+    Allowed are only digits
+
+__--finDate=__*YYYY-MM-DD*
+
+    Set the finishing date to filter the pictures
+    Allowed are only digits
+
+__--startTime=__*HH:MM:SS*
+
+    Set the starting time to filter the pictures
+    Allowed are only digits
+
+__--finTime=__*HH:MM:SS*
+
+    Set the finishing time to filter the pictures
+    Allowed are only digits
+
+__--fileRegex=__*regex*
+
+    Specify a pattern to filter filenames
+    Use standard regular expression syntax to set the filter
+
+__--rename__
+
+    Renames all matching pictures. New filename will be YYYY-MM-DD-HH-MM-SS.EXT
+
+__--debug__
+
+    Displays debug information for parameters and pictures
