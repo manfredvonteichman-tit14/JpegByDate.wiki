@@ -56,8 +56,14 @@ Externe Tests zeigen die Reaktion des Systems auf Fehlerzustände
 ### LOC - Lines of Code
 
      LOC = Anzahl an Codezeilen ohne Kommentare und Leerzeilen
-     Referenzwert: -
-     Toleranzbereich: -
+     Referenzwert: n/a
+     Toleranzbereich: n/a
+
+### Lines of Comments
+
+     CC = Anzahl an Kommentarzeilen (ohne End of Line Comments)
+     Referenzwert: n/a
+     Toleranzbereich: n/a
 
 ### LOCpM - LOC per Module
 
