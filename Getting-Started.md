@@ -12,6 +12,16 @@ __-d__ *YYYY-MM-DD*
     Set the date to filter the pictures
     Allowed are digits and ? as a wildcard
 
+__-e__ *file*
+
+    Stores EXIF parameters in specified file (comma-separated)
+    File will be overwritten if it already exists
+
+__-E__ *file*
+
+    Stores EXIF parameters in specified file (semicolon-separated)
+    File will be overwritten if it already exists
+
 __-f__ *filepattern*
 
     Specify a pattern to filter filenames
