@@ -67,7 +67,7 @@ Externe Tests zeigen die Reaktion des Systems auf Fehlerzustände
 
 ### Comment Rate
 
-    CR = Comments / LOC
+    CR = LOC / Comments
     Referenzwert: 10
     Toleranzbereich: 5 - 10
 
@@ -83,13 +83,13 @@ Externe Tests zeigen die Reaktion des Systems auf Fehlerzustände
     Referenzwert: 0
     Toleranzbereich: 0 - 5
 
-## Metrik Generierung ##
+## Metrik Generierung
 
 Zur Erfassung der Metriken bietet die IDE GPS eine Integration des GNAT Metric-Tools.
 
 Mittels der Zeile
 
-`gnat metric  -dd -ox %OUTPUT_DIRECTORY%\/%OUTPUT_FILE% -x -P%PROJECT_DIRECTORY%\%PROJECT_FILE% --syntax-all --lines-all --complexity-all`
+`gnat metric -dd -ox %OUTPUT_DIRECTORY%\/%OUTPUT_FILE% -x -P%PROJECT_DIRECTORY%\%PROJECT_FILE% --syntax-all --lines-all --complexity-all --coupling-all`
 
 wird ein XML-File mit den entsprechenden Metriken generiert.
 
