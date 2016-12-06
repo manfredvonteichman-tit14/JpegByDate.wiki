@@ -89,7 +89,7 @@ Zur Erfassung der Metriken bietet die IDE GPS eine Integration des GNAT Metric-T
 
 Mittels der Zeile
 
-`gnat metric -dd -ox D:\Users\Andi\Documents\GitHub\JpegByDate\bin\/metrix.xml -x -PD:\Users\Andi\Documents\GitHub\JpegByDate\src\jpegbydate.gpr --declarations --statements --lines --lines-code --lines-comment --lines-blank --lines-average --lines-eol-comment`
+`gnat metric  -dd -ox %OUTPUT_DIRECTORY%\/%OUTPUT_FILE% -x -P%PROJECT_DIRECTORY%\%PROJECT_FILE% --syntax-all --lines-all --complexity-all`
 
 wird ein XML-File mit den entsprechenden Metriken generiert.
 
